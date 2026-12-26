@@ -131,4 +131,38 @@ http://localhost:5173
 
 ## 🌍 Deployment
 
-Nebula
+Nebula is deployed using:
+
+- **Frontend:** Vercel
+- **Backend:** Render
+- **Database:** MongoDB Atlas
+- **Image Storage:** Cloudinary
+
+Visit the application:
+
+👉 [https://nebula-room.vercel.app](https://nebula-room.vercel.app)
+
+## 💡 What I Learned
+
+Building Nebula helped me explore:
+
+- Implementing real-time communication with Socket.IO.
+- Managing authentication and protected routes.
+- Designing room-based messaging architecture.
+- Handling online presence and typing events.
+- Integrating Cloudinary for direct image uploads.
+- Connecting and deploying a full-stack MERN application.
+
+## 👨‍💻 Author
+
+**Divyansh Gupta**
+
+- GitHub: [@divyansh3578-code](https://github.com/divyansh3578-code)
+
+---
+
+<p align="center">
+  Made with ❤️ and a lot of debugging.
+  <br/>
+  <b>Welcome to Nebula. Every conversation has a space.</b> 🌌
+</p>
